@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background-color: #0F0D0E;
+  scroll-behavior: smooth;
+}
+
+* {
+  font-family: 'Manrope', system-ui, sans-serif;
+}
+
+::selection {
+  background: #F28B7B;
+  color: #0F0D0E;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0F0D0E;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a2f2f;
+  border-radius: 8px;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-sunset text-[#1a1213] font-bold px-6 py-3 rounded-xl2 shadow-glow transition-all duration-300 hover:scale-[1.02] hover:brightness-110 active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply bg-elevated border border-white/10 text-offwhite font-semibold px-6 py-3 rounded-xl2 transition-all duration-300 hover:border-coral/50 hover:bg-elevated/80;
+  }
+  .card {
+    @apply bg-surface border border-white/5 rounded-xl2 shadow-card;
+  }
+  .input-field {
+    @apply w-full bg-elevated border border-white/10 rounded-xl px-4 py-3 text-offwhite placeholder-white/30 outline-none transition-all focus:border-coral/60 focus:ring-1 focus:ring-coral/40;
+  }
+  .label {
+    @apply block text-sm font-medium text-white/70 mb-2;
+  }
+  .chip {
+    @apply inline-flex items-center gap-2 bg-elevated border border-white/10 text-offwhite text-sm px-3 py-1.5 rounded-full;
+  }
+  .section-heading {
+    @apply text-2xl md:text-3xl font-extrabold text-offwhite tracking-tight;
+  }
+  .glow-bg {
+    background: radial-gradient(circle at 50% 20%, rgba(242,139,123,0.15), rgba(15,13,14,0) 55%);
+  }
+}
